@@ -1,0 +1,17 @@
+# Core data handling
+pandas>=2.0
+numpy>=1.24
+
+# Statistical tests, power analysis
+scipy>=1.11
+statsmodels>=0.14
+
+# Static figures
+matplotlib>=3.7
+seaborn>=0.13
+
+# Markdown table rendering in reports
+tabulate>=0.9
+
+# Tests
+pytest>=7.4
